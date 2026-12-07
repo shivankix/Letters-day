@@ -670,6 +670,9 @@ a { color: inherit; }
   transform-origin: 50% 100%;
   border-radius: 99px;
   background: linear-gradient(180deg, #f4dfa8, #dfbf82);
+  /* 3D-transformed, near-edge-on boxes hit-test far outside the bouquet and
+     swallow clicks on the hero envelope; they are decoration only */
+  pointer-events: none;
 }
 .stamen::after {
   content: "";
